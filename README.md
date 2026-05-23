@@ -4,17 +4,12 @@ React Native (Expo / Expo Router) + TypeScript + NativeWind + Zustand + expo-hap
 
 ## 必要なパッケージ
 
-初回セットアップ時に以下をインストールしてください（`package.json` に記載済み）:
-
-- `expo-router`, `expo-linking`, `expo-constants`, `expo-splash-screen`
-- `expo-haptics`
-- `zustand`
-- `nativewind`, `tailwindcss`
-- `react-native-reanimated`, `react-native-safe-area-context`, `react-native-screens`
+`package.json` に記載済みです。初回セットアップ:
 
 ```bash
 npm install
 npx expo install expo-router expo-linking expo-constants expo-splash-screen expo-haptics react-native-reanimated react-native-safe-area-context react-native-screens
+npm install zustand nativewind tailwindcss@3.4.17 --legacy-peer-deps
 ```
 
 ## 起動方法
@@ -27,13 +22,18 @@ npm run ios
 npm run android
 ```
 
-> **注意**: プロジェクトが Google ドライブ上にある場合、`npm install` が失敗することがあります。その場合はローカルディスク（例: `C:\dev\04_training_memo`）にコピーしてから実行してください。
+> **注意**: プロジェクトが Google ドライブ (`G:\マイドライブ\...`) 上にある場合、`npm install` が `EBADF` / `EPERM` で失敗することがあります。その場合はローカルディスク（例: `C:\dev\04_training_memo`）にコピーしてから実行してください。
 
 ## プロジェクト構成
 
 | パス | 説明 |
 |------|------|
-| `src/store/useWorkoutStore.ts` | 重量・回数の Zustand ストア |
+| `src/store/useWorkoutStore.ts` | 重量・回数の Zustand ストア（オンメモリ） |
 | `src/utils/haptics.ts` | 触覚フィードバックヘルパー |
 | `src/components/ui/GiantStepper.tsx` | 巨大 +/- ステッパー |
 | `src/app/index.tsx` | ワークアウト記録メイン画面 |
+
+## Git 履歴
+
+1. `Initial commit` — Expo blank TypeScript テンプレート
+2. `feat: ワークアウト記録UI（Fat Finger対策版）プロトタイプを実装`

@@ -8,7 +8,7 @@ React Native (Expo / Expo Router) + TypeScript + NativeWind + Zustand + expo-hap
 
 ```bash
 npm install
-npx expo install expo-router expo-linking expo-constants expo-splash-screen expo-haptics react-native-reanimated react-native-safe-area-context react-native-screens
+npx expo install babel-preset-expo expo-router expo-linking expo-constants expo-splash-screen expo-haptics react-native-reanimated react-native-safe-area-context react-native-screens react-native-worklets
 npm install zustand nativewind tailwindcss@3.4.17 --legacy-peer-deps
 ```
 
